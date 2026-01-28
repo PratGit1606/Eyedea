@@ -40,7 +40,7 @@ interface NextStep {
 }
 
 const teamMembers: TeamMember[] = [
-  { name: 'Saee Pangarkar', imagePlaceholder: '/saee-pangarkar.png' },
+  { name: 'Saee Pangarkar', imagePlaceholder: '/saee-pangarkar.jpg' },
   { name: 'Aditi Rao', imagePlaceholder: '/aditi-rao.jpeg' },
   { name: 'Anthony De Luz', imagePlaceholder: '/anthony-deluz.png' },
   { name: 'Brianna Botello', imagePlaceholder: '/brianna-botello.png' },
@@ -281,7 +281,7 @@ export default function EyeDeaLabs() {
                     src={`${member.imagePlaceholder}`}
                     alt={member.name}
                     fill
-                    className="object-cover"
+                    className="object-cover object-top"
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-br from-teal-600/0 to-cyan-600/0 group-hover:from-teal-600/20 group-hover:to-cyan-600/20 transition-all duration-500"></div>
